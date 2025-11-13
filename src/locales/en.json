@@ -1,0 +1,240 @@
+{
+  "app": {
+    "title": "Nomad Tax Helper",
+    "subtitle": "Your tax navigator for borderless life"
+  },
+  "nav": {
+    "home": "Home",
+    "residency": "Residency",
+    "taxCalculator": "Tax Calculator",
+    "countries": "Knowledge Base",
+    "compare": "Compare Countries",
+    "planner": "Planner"
+  },
+  "home": {
+    "hero": {
+      "title": "Nomad Tax Helper",
+      "subtitle": "Your tax navigator for borderless life",
+      "description": "Helping freelancers, IT professionals, and remote workers understand tax obligations, calculate tax burden, and plan relocations from a tax perspective",
+      "startButton": "Get Started",
+      "exploreButton": "Explore Countries"
+    },
+    "features": {
+      "title": "Key Features",
+      "residency": {
+        "title": "Tax Residency Calculator",
+        "description": "Find out in which country you become a tax resident based on your time spent",
+        "action": "Calculate Residency"
+      },
+      "taxCalc": {
+        "title": "Tax Calculator",
+        "description": "Compare tax burden across different countries for your income type",
+        "action": "Calculate Taxes"
+      },
+      "compare": {
+        "title": "Country Comparison",
+        "description": "Compare tax regimes, cost of living, and conditions for digital nomads",
+        "action": "Compare Countries"
+      },
+      "planner": {
+        "title": "Year Planner",
+        "description": "Plan your travels with tax implications in mind",
+        "action": "Open Planner"
+      },
+      "database": {
+        "title": "Knowledge Base",
+        "description": "Detailed information about tax regimes in popular countries",
+        "action": "Explore Countries"
+      }
+    },
+    "benefits": {
+      "title": "Why Nomad Tax Helper?",
+      "simplicity": {
+        "title": "Simplicity",
+        "description": "Clear calculators and visual results without complex tax terminology"
+      },
+      "accuracy": {
+        "title": "Up-to-date",
+        "description": "Regularly updated information about tax rules and visas"
+      },
+      "expertise": {
+        "title": "Expertise",
+        "description": "Data collected from official sources and consultations with lawyers"
+      }
+    },
+    "cta": {
+      "title": "Ready to optimize your taxes?",
+      "description": "Start with a free tax residency calculation",
+      "button": "Calculate Now"
+    },
+    "disclaimer": {
+      "title": "Important",
+      "text": "Information on the website is for informational purposes only and does not constitute legal or tax advice. For decision-making, consult with a qualified tax professional."
+    }
+  },
+  "residency": {
+    "title": "Tax Residency Calculator",
+    "description": "Enter countries where you spent time during the year and find out where you become a tax resident",
+    "addStay": "Add Stay",
+    "country": "Country",
+    "days": "Number of days in year",
+    "workPermit": "Have work permit / visa",
+    "income": "Have income from this country",
+    "calculate": "Calculate Residency",
+    "totalDays": "Total days",
+    "summary": "Summary",
+    "results": {
+      "noResident": "You are not a tax resident in any of the specified countries",
+      "isResident": "You are a tax resident in {{count}} country",
+      "isResident_plural": "You are a tax resident in {{count}} countries",
+      "resident": "Resident",
+      "notResident": "Not Resident",
+      "daysSpent": "Days spent",
+      "threshold": "Residency threshold",
+      "daysUntil": "Days until residency"
+    },
+    "info": {
+      "title": "How it works?",
+      "text1": "Tax residency usually occurs when staying in a country for more than a certain number of days (most often 183 days per year).",
+      "text2": "A tax resident must file a tax return and pay taxes on all income (including foreign) in the country of residence.",
+      "text3": "Additional factors affecting residency: property ownership, family, business, bank accounts and other 'centers of vital interests'."
+    }
+  },
+  "taxCalc": {
+    "title": "Tax Calculator",
+    "description": "Compare tax burden in different countries for your income type",
+    "parameters": "Calculation Parameters",
+    "annualIncome": "Annual Income (USD)",
+    "incomeType": "Income Type",
+    "selectCountries": "Select countries to compare ({{count}})",
+    "calculate": "Calculate Taxes",
+    "results": {
+      "title": "Comparison Results",
+      "bestOption": "Best Option",
+      "savings": "Savings vs worst",
+      "taxRate": "Tax Rate",
+      "taxAmount": "Tax Amount",
+      "netIncome": "Net Income"
+    },
+    "incomeTypes": {
+      "salary": "Salary",
+      "freelance": "Freelance",
+      "business": "Business/Self-Employed",
+      "dividends": "Dividends",
+      "crypto": "Cryptocurrency"
+    },
+    "warning": {
+      "title": "Important Information",
+      "text": "Calculations are approximate and based on basic tax rates. Actual tax burden may vary depending on social contributions, local taxes, deductions, bilateral tax treaties, and individual tax situation.",
+      "consult": "For accurate calculation and tax planning, consult with a qualified tax consultant."
+    }
+  },
+  "countries": {
+    "title": "Knowledge Base",
+    "description": "Detailed information about tax regimes in popular countries for digital nomads",
+    "search": "Search countries...",
+    "filters": {
+      "digitalNomad": "Digital Nomad Visa",
+      "nhr": "NHR Program"
+    },
+    "taxRates": "Tax Rates",
+    "incomeTax": "Income Tax",
+    "freelanceTax": "Freelance Tax",
+    "capitalGains": "Capital Gains Tax",
+    "cryptoTax": "Cryptocurrency Tax",
+    "noTax": "No Tax",
+    "residencyThreshold": "Residency Threshold",
+    "days": "days",
+    "advantages": "Advantages",
+    "disadvantages": "Disadvantages",
+    "bestFor": "Best For",
+    "specialPrograms": "Special Programs",
+    "available": "Available",
+    "notAvailable": "Not Available",
+    "selectCountry": "Select a country",
+    "selectDescription": "Click on a country on the left to see detailed information"
+  },
+  "compare": {
+    "title": "Country Comparison",
+    "description": "Select up to 4 countries for detailed comparison",
+    "selectCountries": "Select countries ({{count}}/4)",
+    "maxCountries": "Maximum 4 countries for comparison",
+    "quickOverview": "Quick Overview",
+    "detailedComparison": "Detailed Comparison",
+    "parameter": "Parameter",
+    "taxBurden": "Tax Burden Comparison",
+    "average": "Average",
+    "recommendations": {
+      "title": "Recommendations",
+      "bestTax": "Best for tax optimization",
+      "digitalNomad": "Digital Nomad Friendly",
+      "crypto": "For crypto investors",
+      "noCountries": "None of the selected countries",
+      "withVisa": "with Digital Nomad Visa",
+      "withoutTax": "do not tax cryptocurrency"
+    },
+    "emptyState": {
+      "title": "Select countries to compare",
+      "description": "Click on countries above (maximum 4) for detailed comparison"
+    }
+  },
+  "planner": {
+    "title": "Year Planner",
+    "description": "Plan your travels and track tax implications",
+    "addStay": "Add Stay",
+    "startDate": "Start Date",
+    "endDate": "End Date",
+    "statistics": "Statistics",
+    "totalDays": "Total days",
+    "countries": "Countries",
+    "trips": "Trips",
+    "timeline": "Travel Timeline",
+    "distribution": "Distribution by Country",
+    "now": "Now",
+    "past": "Past",
+    "future": "Future",
+    "tips": {
+      "title": "Planning Tips",
+      "tip1": "Monitor the 183-day threshold - it's the standard tax residency threshold in most countries",
+      "tip2": "Plan trips to avoid exceeding the threshold in high-tax countries",
+      "tip3": "Use countries with Digital Nomad Visa for legal long-term stays",
+      "tip4": "Consider additional factors: property ownership, family, bank accounts",
+      "tip5": "Keep documents confirming entry/exit dates (tickets, bookings)"
+    },
+    "emptyState": {
+      "title": "Add trips",
+      "description": "Start planning your year by adding stay dates in different countries"
+    }
+  },
+  "footer": {
+    "description": "Your tax navigator for borderless life. Helping digital nomads understand tax obligations and optimize tax burden.",
+    "importantInfo": "Important Information",
+    "disclaimer": "Information on the website is for informational purposes only and does not constitute legal advice. For decision-making, consult with a qualified tax consultant.",
+    "contacts": "Contacts",
+    "email": "Email",
+    "telegram": "Telegram",
+    "rights": "All rights reserved"
+  },
+  "common": {
+    "add": "Add",
+    "remove": "Remove",
+    "calculate": "Calculate",
+    "loading": "Loading...",
+    "error": "Error",
+    "success": "Success",
+    "cancel": "Cancel",
+    "save": "Save",
+    "edit": "Edit",
+    "delete": "Delete",
+    "select": "Select",
+    "search": "Search",
+    "filter": "Filter",
+    "clear": "Clear",
+    "apply": "Apply",
+    "close": "Close",
+    "back": "Back",
+    "next": "Next",
+    "yes": "Yes",
+    "no": "No"
+  }
+}
