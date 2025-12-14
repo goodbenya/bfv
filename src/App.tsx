@@ -1,26 +1,22 @@
 import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
-import Navigation from './components/Navigation';
-import HomePage from './pages/HomePage';
-import ResidencyCalculator from './pages/ResidencyCalculator';
-import TaxCalculator from './pages/TaxCalculator';
-import CountryDatabase from './pages/CountryDatabase';
-import CountryComparison from './pages/CountryComparison';
-import YearPlanner from './pages/YearPlanner';
+import Header from './components/Header';
 import Footer from './components/Footer';
+import Home from './pages/Home';
+import Services from './pages/Services';
+import About from './pages/About';
+import Contact from './pages/Contact';
 
 function App() {
   return (
     <Router>
-      <div className="min-h-screen flex flex-col">
-        <Navigation />
+      <div className="min-h-screen flex flex-col bg-navy-500">
+        <Header />
         <main className="flex-1">
           <Routes>
-            <Route path="/" element={<HomePage />} />
-            <Route path="/residency" element={<ResidencyCalculator />} />
-            <Route path="/tax-calculator" element={<TaxCalculator />} />
-            <Route path="/countries" element={<CountryDatabase />} />
-            <Route path="/compare" element={<CountryComparison />} />
-            <Route path="/planner" element={<YearPlanner />} />
+            <Route path="/" element={<Home />} />
+            <Route path="/services" element={<Services />} />
+            <Route path="/about" element={<About />} />
+            <Route path="/contact" element={<Contact />} />
           </Routes>
         </main>
         <Footer />
